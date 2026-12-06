@@ -1,909 +1,144 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>New Wave Lab — Dossier</title>
-<meta name="description" content="New Wave Lab — formación, cultura y profesión en música electrónica para Canarias">
-<meta property="og:title" content="New Wave Lab — Dossier">
-<meta property="og:description" content="Programa itinerante de formación en música electrónica para Canarias: masterclasses, talleres y charlas con profesionales de la escena.">
+<title>New Wave · Dossieres</title>
+<meta name="description" content="Los dos dossieres de New Wave: el proyecto completo y New Wave Lab. Para leer aquí o descargar en PDF.">
+<meta name="robots" content="noindex,nofollow">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#000000">
-<link rel="icon" type="image/png" href="brand/isotipo-light.png">
+<meta property="og:site_name" content="New Wave">
+<meta property="og:title" content="New Wave · Dossieres">
+<meta property="og:description" content="Los dos dossieres de New Wave: el proyecto completo y New Wave Lab. Para leer aquí o descargar en PDF.">
+<meta property="og:url" content="https://newwave-lab.vercel.app/">
+<meta property="og:image" content="https://newwave-lab.vercel.app/og/og-new-wave.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://newwave-lab.vercel.app/og/og-new-wave.jpg">
+<meta name="theme-color" content="#04050a">
+<link rel="icon" type="image/png" href="/brand/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800;900&family=Archivo:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800&family=Archivo:wght@400;600&family=Space+Mono&display=swap">
 <style>
-:root{
-  --bg:#000; --surface:#121212; --surface2:#1a1a1a; --surface3:#232323;
-  --fg:#fff; --muted:#a7a7a7; --accent:#ff5a2b; --accent2:#4a5bff; --deep:#1b2aa0;
-  --on-accent:#0a0a0a; --line:rgba(255,255,255,.13); --shadow:rgba(0,0,0,.6);
-  color-scheme:dark; font-size:16px;
-}
-:root[data-theme="light"]{
-  --bg:#fff; --surface:#f3f3f5; --surface2:#ececf3; --surface3:#e3e3ee;
-  --fg:#0b0e2c; --muted:#54598c; --accent:#ff5a2b; --accent2:#2b3df0;
-  --line:rgba(11,14,44,.13); --shadow:rgba(20,24,60,.14); color-scheme:light;
-}
-@media (prefers-color-scheme:light){
-  :root:not([data-theme="dark"]){
-    --bg:#fff; --surface:#f3f3f5; --surface2:#ececf3; --surface3:#e3e3ee;
-    --fg:#0b0e2c; --muted:#54598c; --accent:#ff5a2b; --accent2:#2b3df0;
-    --line:rgba(11,14,44,.13); --shadow:rgba(20,24,60,.14); color-scheme:light;
-  }
-}
+@font-face{font-family:'Dreadnoughtus';src:url(/brand/dreadnoughtus.ttf) format('truetype');font-weight:400 700;font-display:swap}
 *{box-sizing:border-box}
-html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
-html,body{background:var(--bg);margin:0}
-body{
-  font-family:'Archivo',system-ui,sans-serif;color:var(--fg);
-  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
-  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
-  overflow-x:hidden;line-height:1.5;
-}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:39;background:var(--bg)}
-.wrap{max-width:1120px;margin:0 auto}
-h1,h2,h3,h4{font-family:'Unbounded',system-ui,sans-serif;text-wrap:balance;margin:0}
-p{margin:0}
+:root{--bg:#04050a;--panel:#0d0f18;--panel2:#141725;--fg:#fff;--soft:#cfd1dc;--muted:#9296ab;--accent:#ff5a2b;--accent2:#4a5bff;--deep:#05178e;--line:rgba(255,255,255,.14);
+  --display:'Dreadnoughtus','Unbounded',sans-serif;--head:'Unbounded',system-ui,sans-serif;--body:'Archivo',system-ui,sans-serif;--mono:'Space Mono',ui-monospace,monospace;
+  --gut:max(16px,env(safe-area-inset-left,0px));color-scheme:dark}
+html{background-color:var(--bg);background-image:radial-gradient(70vw 460px at -12% 4%,rgba(74,91,255,.26),transparent 70%),radial-gradient(60vw 420px at 112% 38%,rgba(255,90,43,.13),transparent 70%);background-repeat:no-repeat;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);color:var(--fg);font-size:16px;line-height:1.55;min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
 a{color:inherit}
 img{max-width:100%;display:block}
-button{font:inherit;color:inherit}
-::selection{background:var(--accent);color:#0a0a0a}
-.eyebrow{font-family:'Space Mono',monospace;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 .9rem}
-.muted{color:var(--muted)}
-.section{padding-block:clamp(3.5rem,8vw,6.5rem)}
-.section-head{max-width:700px;margin-bottom:clamp(1.8rem,4vw,3rem)}
-.section-head h2{font-size:clamp(1.9rem,5vw,3.2rem);font-weight:800;line-height:1.04;letter-spacing:-.01em}
-.section-head p{color:var(--muted);font-size:1.03rem;line-height:1.6;margin-top:1rem;max-width:56ch}
-.dark-only{display:block}.light-only{display:none}
-:root[data-theme="light"] .dark-only{display:none}
-:root[data-theme="light"] .light-only{display:block}
-@media (prefers-color-scheme:light){
-  :root:not([data-theme="dark"]) .dark-only{display:none}
-  :root:not([data-theme="dark"]) .light-only{display:block}
-}
+h1,h2,h3,p{margin:0}
+.wrap{width:100%;max-width:1060px;margin:0 auto;padding:0 var(--gut)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.bar{position:sticky;top:0;z-index:20;background:rgba(4,5,10,.78);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.bar .wrap{display:flex;align-items:center;gap:.8rem;height:58px}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;flex:none}
+.brand .iso{height:30px;width:auto}
+.brand .logo{height:13px;width:auto}
+.bar .t{font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-left:.4rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.bar .sp{flex:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:44px;padding:0 1.15rem;border-radius:999px;font-family:var(--head);font-weight:700;font-size:.82rem;text-decoration:none;border:1px solid transparent;white-space:nowrap;cursor:pointer;transition:transform .15s,background .15s,border-color .15s}
+.btn:active{transform:scale(.97)}
+.btn-p{background:var(--accent);color:#0a0a0a}
+.btn-p:hover{background:#ff7347}
+.btn-o{border-color:rgba(255,255,255,.3);color:#fff;background:rgba(255,255,255,.04)}
+.btn-o:hover{border-color:#fff}
+.btn svg{width:16px;height:16px;flex:none}
+.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
+.mono{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+footer{margin-top:auto;border-top:1px solid var(--line);padding:1.4rem 0 calc(1.4rem + env(safe-area-inset-bottom,0px))}
+footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;justify-content:space-between;align-items:center}
+footer .s{font-family:var(--display);text-transform:uppercase;color:var(--accent);font-size:.78rem;letter-spacing:.02em}
+.talk{position:relative;overflow:hidden;border-radius:26px;padding:clamp(1.4rem,4vw,2.4rem);background:linear-gradient(135deg,var(--accent2),var(--deep) 60%,#020a4a)}
+.talk::before{content:"";position:absolute;inset:-30%;background:radial-gradient(36% 36% at 22% 26%,rgba(255,90,43,.5),transparent 72%);animation:blob 18s ease-in-out infinite alternate}
+@keyframes blob{to{transform:translate(9%,6%) scale(1.12)}}
+.talk>*{position:relative}
+.talk h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(1.6rem,5vw,2.4rem);line-height:1}
+.talk p{color:#fff;margin:.6rem 0 1.2rem;max-width:34rem}
+.talk .acts{display:flex;flex-wrap:wrap;gap:.6rem}
+.talk .btn-o{background:rgba(0,0,0,.18)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
-/* buttons */
-.btn{font-family:'Unbounded',sans-serif;font-weight:700;font-size:.88rem;border-radius:999px;padding:.95rem 1.7rem;display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;border:1px solid transparent;transition:transform .18s ease,filter .18s ease;text-decoration:none;white-space:nowrap;background:none}
-.btn:hover{transform:scale(1.035)}
-.btn:active{transform:scale(.98)}
-.btn-primary{background:var(--accent);color:var(--on-accent)}
-.btn-outline{border-color:var(--fg);color:var(--fg)}
-.btn-outline:hover{border-color:var(--accent);color:var(--accent)}
-.btn-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:2rem;justify-content:center}
-
-/* nav */
-.topnav{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;padding-block:.85rem;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.topnav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
-.brand{display:flex;align-items:center;gap:.6rem}
-.brand img{height:18px;width:auto}
-.lab-pill{font-family:'Space Mono',monospace;font-weight:700;font-size:.66rem;letter-spacing:.14em;padding:.25rem .55rem;border-radius:999px;background:var(--accent);color:#0a0a0a}
-.theme-btn{font-family:'Space Mono',monospace;font-size:.68rem;letter-spacing:.06em;border:1px solid var(--line);background:transparent;color:var(--muted);padding:.5rem .8rem;border-radius:999px;cursor:pointer}
-.theme-btn:hover{border-color:var(--accent);color:var(--fg)}
-
-/* hero */
-.hero{position:relative;overflow:hidden;padding-top:clamp(2rem,6vw,4rem);padding-bottom:clamp(2rem,5vw,3.5rem)}
-.hero::before{content:"";position:absolute;inset:-25% -10% auto;height:75%;pointer-events:none;filter:blur(14px);
-  background:radial-gradient(55% 55% at 72% 15%,color-mix(in srgb,var(--accent2) 32%,transparent),transparent 70%),radial-gradient(42% 42% at 10% 5%,color-mix(in srgb,var(--accent) 24%,transparent),transparent 70%)}
-.intro{position:relative;display:flex;flex-direction:column;align-items:center;gap:1.2rem;text-align:center}
-.iso-stage{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;width:190px;perspective:1000px}
-.iso-stage::before{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--accent2) 28%,transparent),transparent 72%);filter:blur(22px);pointer-events:none}
-.iso{width:66%;animation:spin3d 14s linear infinite;transform-style:preserve-3d;touch-action:none;cursor:grab;user-select:none;filter:drop-shadow(0 10px 30px var(--shadow))}
-.iso img{width:100%;pointer-events:none}
-@keyframes spin3d{from{transform:rotateY(var(--offset,0deg))}to{transform:rotateY(calc(var(--offset,0deg) + 360deg))}}
-.wordmark{display:flex;align-items:center;gap:.8rem}
-.wordmark img{height:clamp(24px,5vw,38px);width:auto}
-.wordmark .lab-big{font-family:'Unbounded',sans-serif;font-weight:900;font-size:clamp(1.2rem,3.6vw,1.9rem);letter-spacing:.06em;padding:.2rem .7rem .25rem;border-radius:12px;background:var(--accent);color:#0a0a0a;line-height:1.1}
-.drag-hint{font-family:'Space Mono',monospace;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.hero-content{position:relative;max-width:760px;margin:2rem auto 0;text-align:center}
-.hero-title{font-size:clamp(2.3rem,7.4vw,4.8rem);font-weight:900;line-height:.92;letter-spacing:-.015em}
-.hero-title em{font-style:italic;color:var(--accent);display:block}
-.hero-sub{margin:1.3rem auto 0;color:var(--muted);max-width:52ch;line-height:1.65;font-size:1.02rem}
-.hero-meta{margin-top:2.2rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;font-family:'Space Mono',monospace;font-size:.72rem;color:var(--muted)}
-.hero-meta b{color:var(--fg);display:block;font-size:1.25rem;font-family:'Unbounded',sans-serif;font-weight:800;margin-bottom:.15rem}
-@media (max-width:620px){.hero-meta{grid-template-columns:1fr 1fr}}
-
-/* mission */
-.mission{position:relative;overflow:hidden;border-radius:36px;background:linear-gradient(135deg,var(--accent2),var(--deep) 55%,var(--accent));padding:clamp(2rem,6vw,4.2rem);display:flex;flex-direction:column;gap:1.1rem}
-.mission .ghost{position:absolute;right:-2rem;top:50%;transform:translateY(-50%);width:clamp(200px,32vw,400px);opacity:.15;pointer-events:none}
-.mission .eyebrow{color:rgba(255,255,255,.85)}
-.mission-quote{font-family:'Unbounded',sans-serif;font-weight:800;color:#fff;font-size:clamp(1.6rem,4.4vw,3rem);line-height:1.08;max-width:19ch;position:relative}
-.mission-sub{color:rgba(255,255,255,.9);font-size:1.02rem;line-height:1.6;max-width:54ch;position:relative}
-
-/* stat tiles with sources */
-.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem}
-@media (max-width:900px){.stat-grid{grid-template-columns:1fr 1fr}}
-@media (max-width:440px){.stat-grid{grid-template-columns:1fr}}
-.stat{border:1px solid var(--line);border-radius:20px;background:var(--surface);padding:1.3rem 1.2rem 1.1rem;cursor:pointer;text-align:left;transition:border-color .2s,transform .2s;display:flex;flex-direction:column;gap:.35rem;min-height:170px}
-@media (max-width:440px){.stat{min-height:0}.stat .src{margin-top:.5rem}}
-.stat:hover{transform:translateY(-3px)}
-.stat.open{border-color:var(--accent)}
-.stat .num{font-family:'Unbounded',sans-serif;font-weight:800;font-size:clamp(1.4rem,3vw,1.9rem);line-height:1.1;font-variant-numeric:tabular-nums}
-.stat:nth-child(odd) .num{color:var(--accent)}
-.stat:nth-child(even) .num{color:var(--accent2)}
-.stat .lbl{color:var(--fg);font-size:.88rem;line-height:1.4}
-.stat .src{margin-top:auto;font-family:'Space Mono',monospace;font-size:.64rem;color:var(--muted);letter-spacing:.03em}
-.stat .why{display:none;font-size:.82rem;color:var(--muted);line-height:1.5;border-top:1px solid var(--line);padding-top:.6rem;margin-top:.3rem}
-.stat.open .why{display:block}
-.hint{font-family:'Space Mono',monospace;font-size:.68rem;color:var(--muted);margin-top:1rem;letter-spacing:.04em}
-
-.gap-panel{margin-top:1.4rem;border-radius:24px;border:1px solid var(--line);background:linear-gradient(155deg,var(--surface2),var(--surface));padding:clamp(1.4rem,4vw,2.2rem);display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
-@media (max-width:760px){.gap-panel{grid-template-columns:1fr}}
-.gap-panel h3{font-size:1.25rem;line-height:1.25}
-.gap-panel p{color:var(--muted);line-height:1.65;margin-top:.7rem;font-size:.95rem}
-.gap-panel strong{color:var(--fg)}
-
-/* pillars */
-.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-@media (max-width:820px){.pillars{grid-template-columns:1fr}}
-.pillar{border:1px solid var(--line);border-radius:22px;background:var(--surface);padding:1.7rem 1.5rem;position:relative;overflow:hidden}
-.pillar .k{font-family:'Space Mono',monospace;font-size:.7rem;color:var(--muted)}
-.pillar h3{font-size:1.5rem;margin-top:.5rem}
-.pillar p{color:var(--muted);margin-top:.7rem;line-height:1.6;font-size:.93rem}
-.pillar::after{content:"";position:absolute;right:-30px;bottom:-30px;width:120px;height:120px;border-radius:50%;filter:blur(30px);opacity:.35}
-.pillar:nth-child(1)::after{background:var(--accent)}
-.pillar:nth-child(2)::after{background:var(--accent2)}
-.pillar:nth-child(3)::after{background:linear-gradient(var(--accent),var(--accent2))}
-
-/* program tabs */
-.tabs{display:flex;gap:.5rem;overflow-x:auto;padding-bottom:.6rem;margin:0 -16px;padding-inline:16px;scrollbar-width:thin;scroll-snap-type:x proximity}
-.tab{flex:none;scroll-snap-align:start;font-family:'Unbounded',sans-serif;font-weight:600;font-size:.78rem;padding:.7rem 1.1rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);cursor:pointer;white-space:nowrap;transition:background .2s,border-color .2s,color .2s}
-.tab:hover{border-color:var(--fg)}
-.tab[aria-selected="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
-.module{margin-top:1rem;border-radius:28px;border:1px solid var(--line);background:var(--surface);overflow:hidden;display:grid;grid-template-columns:1.15fr .85fr}
-@media (max-width:820px){.module{grid-template-columns:1fr}}
-.module-main{padding:clamp(1.5rem,4vw,2.4rem)}
-.module-main .num{font-family:'Space Mono',monospace;font-size:.72rem;color:var(--accent);letter-spacing:.1em}
-.module-main h3{font-size:clamp(1.4rem,3.4vw,2rem);margin-top:.5rem;line-height:1.1}
-.module-main p.desc{color:var(--muted);line-height:1.65;margin-top:.9rem}
-.module-main ul{margin:1.2rem 0 0;padding:0;list-style:none;display:grid;gap:.55rem}
-.module-main li{display:flex;gap:.6rem;line-height:1.5;font-size:.94rem}
-.module-main li::before{content:"";flex:none;width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);margin-top:.45rem}
-.chips{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:1.2rem}
-.chip{font-family:'Space Mono',monospace;font-size:.68rem;padding:.35rem .7rem;border-radius:999px;border:1px solid var(--line);background:var(--bg)}
-.chip.hot{border-color:var(--accent);color:var(--accent)}
-.module-side{padding:clamp(1.5rem,4vw,2.4rem);background:linear-gradient(160deg,color-mix(in srgb,var(--accent2) 30%,var(--surface2)),var(--surface2));display:flex;flex-direction:column;gap:1rem;justify-content:space-between}
-.module-side .k{font-family:'Space Mono',monospace;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.module-side .who{font-family:'Unbounded',sans-serif;font-weight:700;font-size:1.25rem;line-height:1.2;margin-top:.35rem}
-.module-side .whorole{color:var(--muted);font-size:.88rem;margin-top:.35rem;line-height:1.5}
-.module-side .value{border-top:1px solid var(--line);padding-top:1rem}
-.module-side .value p{font-size:.9rem;line-height:1.55;margin-top:.35rem}
-
-/* speakers */
-.speakers{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-@media (max-width:900px){.speakers{grid-template-columns:1fr 1fr}}
-@media (max-width:520px){.speakers{grid-template-columns:1fr}}
-.speaker{border:1px solid var(--line);border-radius:22px;padding:1.5rem;background:var(--surface);display:flex;flex-direction:column;gap:.5rem}
-.speaker:nth-child(odd){background:color-mix(in srgb,var(--accent2) 14%,var(--surface))}
-.speaker:nth-child(even){background:color-mix(in srgb,var(--accent) 12%,var(--surface))}
-.speaker .area{font-family:'Space Mono',monospace;font-size:.68rem;color:var(--accent);letter-spacing:.08em;text-transform:uppercase}
-.speaker h3{font-size:1.3rem}
-.speaker p{color:var(--muted);font-size:.9rem;line-height:1.55}
-.speaker.more{border-style:dashed;background:transparent!important}
-.note{margin-top:1rem;color:var(--muted);font-size:.84rem;max-width:70ch}
-
-/* formats */
-.formats{display:grid;grid-template-columns:repeat(5,1fr);gap:.7rem}
-@media (max-width:900px){.formats{grid-template-columns:1fr 1fr}}
-.fmt{border:1px solid var(--line);border-radius:20px;padding:1.2rem 1.1rem;background:var(--surface);cursor:pointer;text-align:left;transition:border-color .2s,transform .2s}
-.fmt:hover{transform:translateY(-3px)}
-.fmt[aria-pressed="true"]{border-color:var(--accent);background:var(--surface2)}
-.fmt .d{font-family:'Space Mono',monospace;font-size:.66rem;color:var(--muted)}
-.fmt h4{font-size:.98rem;margin-top:.4rem;line-height:1.25}
-.fmt-detail{margin-top:1rem;border-radius:22px;border:1px solid var(--line);background:var(--surface2);padding:1.4rem 1.6rem;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:1.2rem;align-items:start}
-@media (max-width:760px){.fmt-detail{grid-template-columns:1fr 1fr}}
-.fmt-detail .big{grid-column:1/-1}
-@media (min-width:761px){.fmt-detail .big{grid-column:auto}}
-.fmt-detail .k{font-family:'Space Mono',monospace;font-size:.66rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
-.fmt-detail .v{font-family:'Unbounded',sans-serif;font-weight:700;font-size:1.05rem;margin-top:.3rem}
-.fmt-detail p{color:var(--muted);font-size:.92rem;line-height:1.6;margin-top:.3rem}
-
-/* map */
-.map-wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:1rem}
-@media (max-width:860px){.map-wrap{grid-template-columns:1fr}}
-.map-card{border:1px solid var(--line);border-radius:28px;background:var(--surface);padding:1rem 1rem .6rem;position:relative}
-.map-svg{width:100%;height:auto;display:block}
-.isl{cursor:pointer;transition:filter .2s}
-.isl ellipse,.isl circle{stroke:var(--bg);stroke-width:2;transition:transform .25s}
-.isl.p1 ellipse,.isl.p1 circle{fill:var(--accent)}
-.isl.p2 ellipse,.isl.p2 circle{fill:var(--accent2)}
-.isl.p3 ellipse,.isl.p3 circle{fill:color-mix(in srgb,var(--accent2) 45%,var(--surface3))}
-.isl.sel ellipse,.isl.sel circle{stroke:var(--fg);stroke-width:3}
-.isl text{font-family:'Space Mono',monospace;font-size:15px;font-weight:700;fill:var(--fg);pointer-events:none}
-.legend{display:flex;gap:1rem;flex-wrap:wrap;font-family:'Space Mono',monospace;font-size:.66rem;color:var(--muted);padding:.4rem .4rem .2rem}
-.legend span{display:inline-flex;align-items:center;gap:.4rem}
-.legend i{width:.7rem;height:.7rem;border-radius:50%;display:inline-block}
-.island-panel{border:1px solid var(--line);border-radius:28px;background:linear-gradient(160deg,var(--surface2),var(--surface));padding:1.6rem;display:flex;flex-direction:column;gap:1rem}
-.island-panel .phase{align-self:flex-start;font-family:'Space Mono',monospace;font-size:.68rem;padding:.35rem .7rem;border-radius:999px;background:var(--accent);color:#0a0a0a;font-weight:700}
-.island-panel h3{font-size:1.8rem}
-.island-panel .row{display:flex;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);padding-top:.7rem;font-size:.9rem}
-.island-panel .row b{font-family:'Unbounded',sans-serif}
-.island-panel p{color:var(--muted);font-size:.92rem;line-height:1.6}
-
-/* calculator */
-.calc{border-radius:32px;border:1px solid var(--line);background:var(--surface);padding:clamp(1.4rem,4vw,2.4rem);display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.6rem)}
-@media (max-width:860px){.calc{grid-template-columns:1fr}}
-.calc label,.calc .lab{display:block;font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:.6rem}
-.isl-chips{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1.5rem}
-.isl-chip{font-family:'Archivo',sans-serif;font-weight:600;font-size:.85rem;padding:.55rem .9rem;border-radius:999px;border:1px solid var(--line);background:var(--bg);cursor:pointer}
-.isl-chip[aria-pressed="true"]{background:var(--accent2);border-color:var(--accent2);color:#fff}
-.ctrl{margin-bottom:1.5rem}
-.ctrl-row{display:flex;align-items:center;gap:1rem}
-.ctrl-row output{font-family:'Unbounded',sans-serif;font-weight:700;min-width:4.2rem;text-align:right}
-input[type=range]{flex:1;accent-color:var(--accent);height:28px}
-.results{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;align-content:start}
-.res{border-radius:18px;padding:1.1rem;background:var(--surface2);border:1px solid var(--line)}
-.res .n{font-family:'Unbounded',sans-serif;font-weight:800;font-size:clamp(1.3rem,3vw,1.7rem);font-variant-numeric:tabular-nums}
-.res:nth-child(1) .n{color:var(--accent2)}
-.res:nth-child(2) .n{color:var(--accent)}
-.res .l{color:var(--muted);font-size:.8rem;margin-top:.25rem;line-height:1.35}
-.res.wide{grid-column:1/-1;background:linear-gradient(135deg,var(--accent2),var(--deep) 60%,var(--accent));border:none;color:#fff}
-.res.wide .n{color:#fff}
-.res.wide .l{color:rgba(255,255,255,.88)}
-.calc-note{grid-column:1/-1;font-size:.78rem;color:var(--muted);line-height:1.55;border-top:1px solid var(--line);padding-top:1rem}
-
-/* impact */
-.impact{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-@media (max-width:900px){.impact{grid-template-columns:1fr 1fr}}
-@media (max-width:540px){.impact{grid-template-columns:1fr}}
-.imp{border:1px solid var(--line);border-radius:22px;background:var(--surface);padding:1.5rem}
-.imp svg{width:2rem;height:2rem;color:var(--accent);margin-bottom:.9rem}
-.imp:nth-child(even) svg{color:var(--accent2)}
-.imp h3{font-size:1.05rem;line-height:1.3}
-.imp p{color:var(--muted);font-size:.9rem;line-height:1.6;margin-top:.55rem}
-.kpi{margin-top:1.4rem;border-radius:24px;border:1px solid var(--line);overflow:hidden}
-.kpi-row{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:1rem;padding:.95rem 1.3rem;border-top:1px solid var(--line);font-size:.9rem;align-items:center}
-.kpi-row:first-child{border-top:none;background:var(--surface2);font-family:'Space Mono',monospace;font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.kpi-row b{font-family:'Unbounded',sans-serif;font-weight:700;font-size:.9rem}
-.kpi-row span{color:var(--muted)}
-@media (max-width:620px){.kpi-row{grid-template-columns:1fr;gap:.25rem}.kpi-row:first-child{display:none}}
-
-/* track record */
-.track{display:grid;grid-template-columns:repeat(5,1fr);gap:.7rem}
-@media (max-width:860px){.track{grid-template-columns:1fr 1fr}}
-.tile{border:1px solid var(--line);border-radius:18px;background:var(--surface);padding:1.2rem 1.1rem}
-.tile .num{font-family:'Unbounded',sans-serif;font-weight:800;font-size:clamp(1.3rem,2.6vw,1.75rem);font-variant-numeric:tabular-nums}
-.tile:nth-child(odd) .num{color:var(--accent)}
-.tile:nth-child(even) .num{color:var(--accent2)}
-.tile .lbl{display:block;margin-top:.35rem;color:var(--muted);font-size:.8rem;line-height:1.35}
-.track-text{margin-top:1.4rem;display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;color:var(--muted);line-height:1.7}
-@media (max-width:760px){.track-text{grid-template-columns:1fr}}
-.track-text strong{color:var(--fg)}
-.pull{font-family:'Unbounded',sans-serif;font-weight:600;font-size:clamp(1.15rem,2.5vw,1.5rem);line-height:1.35;border-left:3px solid var(--accent);padding-left:1rem;color:var(--fg)}
-
-/* spaces */
-.spaces{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem}
-@media (max-width:860px){.spaces{grid-template-columns:1fr 1fr}}
-@media (max-width:480px){.spaces{grid-template-columns:1fr}}
-.space{border:1px solid var(--line);border-radius:20px;padding:1.3rem;background:var(--surface)}
-.space h4{font-size:.98rem;line-height:1.3}
-.space p{color:var(--muted);font-size:.86rem;line-height:1.55;margin-top:.45rem}
-.space .tag{display:inline-block;margin-top:.8rem;font-family:'Space Mono',monospace;font-size:.64rem;padding:.3rem .6rem;border-radius:999px;border:1px solid var(--accent);color:var(--accent)}
-.zero{margin-top:1rem;border-radius:22px;padding:1.3rem 1.5rem;background:var(--surface2);border:1px solid var(--line);display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
-.zero b{font-family:'Unbounded',sans-serif;font-size:2rem;color:var(--accent)}
-.zero p{color:var(--muted);flex:1;min-width:220px;line-height:1.55}
-
-/* how to contract */
-.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:.7rem;counter-reset:s}
-@media (max-width:900px){.steps{grid-template-columns:1fr}}
-.step{border:1px solid var(--line);border-radius:20px;background:var(--surface);padding:1.3rem 1.2rem;position:relative}
-.step .n{font-family:'Space Mono',monospace;font-size:.7rem;color:var(--accent)}
-.step h4{font-size:.98rem;margin-top:.4rem;line-height:1.3}
-.step p{color:var(--muted);font-size:.86rem;line-height:1.55;margin-top:.45rem}
-.legal{margin-top:1rem;border-radius:28px;padding:clamp(1.4rem,4vw,2.2rem);background:linear-gradient(135deg,var(--accent2),var(--deep) 60%,#0e1660);color:#fff;display:grid;grid-template-columns:auto 1fr;gap:1.6rem;align-items:center}
-@media (max-width:620px){.legal{grid-template-columns:1fr}}
-.legal .big{font-family:'Unbounded',sans-serif;font-weight:900;font-size:clamp(2rem,6vw,3.4rem);line-height:1}
-.legal .big small{display:block;font-family:'Space Mono',monospace;font-size:.7rem;font-weight:400;letter-spacing:.1em;margin-top:.5rem;opacity:.85}
-.legal p{line-height:1.65;color:rgba(255,255,255,.92);font-size:.95rem}
-.packs{margin-top:1rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-@media (max-width:860px){.packs{grid-template-columns:1fr}}
-.pack{border:1px solid var(--line);border-radius:24px;background:var(--surface);padding:1.6rem;display:flex;flex-direction:column;gap:.6rem}
-.pack.feat{border-color:var(--accent)}
-.pack .badge{align-self:flex-start;font-family:'Space Mono',monospace;font-size:.64rem;font-weight:700;padding:.3rem .6rem;border-radius:999px;background:var(--accent2);color:#fff}
-.pack.feat .badge{background:var(--accent);color:#0a0a0a}
-.pack h3{font-size:1.3rem}
-.pack p{color:var(--muted);font-size:.9rem;line-height:1.55}
-.pack ul{list-style:none;padding:0;margin:.4rem 0 0;display:grid;gap:.45rem;font-size:.88rem}
-.pack li{display:flex;gap:.55rem}
-.pack li::before{content:"→";color:var(--accent);font-family:'Space Mono',monospace}
-
-/* roadmap */
-.road{position:relative;display:grid;gap:.9rem}
-.road::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--accent),var(--accent2))}
-.mile{position:relative;padding-left:2.6rem}
-.mile::before{content:"";position:absolute;left:4px;top:.35rem;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
-.mile:nth-child(even)::before{border-color:var(--accent2)}
-.mile .when{font-family:'Space Mono',monospace;font-size:.7rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
-.mile h4{font-size:1.1rem;margin-top:.25rem}
-.mile p{color:var(--muted);font-size:.9rem;line-height:1.6;margin-top:.3rem;max-width:60ch}
-
-/* closing */
-.close{border-radius:36px;padding:clamp(2rem,6vw,4rem);background:var(--surface);border:1px solid var(--line);text-align:center;position:relative;overflow:hidden}
-.close::before{content:"";position:absolute;inset:auto -20% -60% -20%;height:120%;background:radial-gradient(50% 50% at 50% 50%,color-mix(in srgb,var(--accent) 25%,transparent),transparent 70%);pointer-events:none}
-.close h2{font-size:clamp(1.8rem,5vw,3rem);font-weight:900;line-height:1.05;position:relative}
-.close p{color:var(--muted);max-width:52ch;margin:1rem auto 0;line-height:1.6;position:relative}
-.contact{position:relative;margin-top:1.8rem;display:inline-flex;flex-direction:column;gap:.3rem;font-family:'Space Mono',monospace;font-size:.85rem}
-.contact b{font-family:'Unbounded',sans-serif;font-size:1.05rem}
-
-/* sources */
-.sources{border-top:1px solid var(--line);padding-block:2.4rem}
-.sources h5{font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 1rem}
-.sources ol{margin:0;padding-left:1.2rem;display:grid;gap:.45rem;color:var(--muted);font-size:.8rem;line-height:1.5}
-.sources a{color:var(--fg);text-decoration-color:var(--line)}
-footer{border-top:1px solid var(--line);padding-block:2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:var(--muted);font-size:.82rem}
-footer img{height:18px}
-
-@media(prefers-reduced-motion:reduce){.iso{animation:none}*{transition-duration:.01ms!important}}
+.hero{padding:clamp(2.2rem,7vw,4.6rem) 0 clamp(1.4rem,4vw,2.4rem)}
+.hero h1{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(2.2rem,10.9vw,7.4rem);line-height:.9;letter-spacing:.005em;margin:.7rem 0 1.1rem;max-width:100%;overflow:hidden}
+.hero h1 span{color:var(--accent)}
+.hero p.lead{font-size:clamp(1.02rem,2.4vw,1.2rem);color:var(--soft);max-width:36rem}
+.docs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(.9rem,2.4vw,1.6rem);padding-bottom:clamp(1.6rem,5vw,3rem)}
+.doc{position:relative;display:grid;grid-template-columns:minmax(0,44%) 1fr;gap:clamp(.9rem,2.2vw,1.5rem);align-items:center;border:1px solid var(--line);border-radius:26px;background:linear-gradient(160deg,var(--panel2),var(--panel));padding:clamp(.8rem,2vw,1.2rem);overflow:hidden}
+.doc::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(420px circle at var(--gx,50%) var(--gy,-20%),rgba(255,255,255,.1),transparent 60%);opacity:0;transition:opacity .3s}
+.doc:hover::before,.doc.tilt::before{opacity:1}
+.cover{display:block;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.18);box-shadow:0 18px 40px rgba(0,0,0,.55);transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out;aspect-ratio:1500/2123;background:#000}
+.cover img{width:100%;height:100%;object-fit:cover}
+.doc .tx{min-width:0}
+.doc h2{font-family:var(--head);font-weight:800;font-size:clamp(1.25rem,3vw,1.7rem);line-height:1.1;margin:.5rem 0 .6rem}
+.doc p{color:var(--soft);font-size:.95rem;line-height:1.5}
+.doc .acts{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.1rem}
+.doc h2 a{text-decoration:none}
+.doc h2 a::after{content:"";position:absolute;inset:0}
+.doc .acts{position:relative;z-index:1}
+.pad{padding-bottom:clamp(2rem,6vw,3.6rem)}
+@media (max-width:820px){.docs{grid-template-columns:1fr}.doc{grid-template-columns:minmax(0,36%) 1fr}}
+@media (max-width:420px){.doc p{font-size:.88rem}.doc .acts .btn{padding:0 .95rem;font-size:.78rem}}
 </style>
 </head>
 <body>
-
-<nav class="topnav">
+<header class="bar"><div class="wrap"><a class="brand" href="/" aria-label="New Wave, dossieres"><img class="iso" src="/brand/iso.png" alt="" width="60" height="82"><img class="logo" src="/brand/logo.png" alt="New Wave" width="236" height="30"></a><span class="sp"></span><a class="btn btn-o" href="mailto:info.wearenewwave@gmail.com">Contacto</a></div></header>
+<main>
   <div class="wrap">
-    <div class="brand">
-      <img class="dark-only" src="brand/logo-dark.png" alt="New Wave">
-      <img class="light-only" src="brand/logo-light.png" alt="New Wave">
-      <span class="lab-pill">LAB</span>
-    </div>
-    <button class="theme-btn" id="themeBtn" type="button">MODO · AUTO</button>
+    <section class="hero">
+      <p class="eyebrow">Diciembre 2026 · Tenerife</p>
+      <h1>Dossie<span>res</span></h1>
+      <p class="lead">Dos documentos para conocer New Wave: el proyecto completo y New Wave Lab. Se pueden leer aquí o descargar en PDF.</p>
+    </section>
+    <section class="docs" aria-label="Dossieres">
+    <article class="doc" data-tilt>
+      <a class="cover" href="/new-wave" tabindex="-1" aria-hidden="true"><img src="/paginas/new-wave-01-900.webp" alt="" width="900" height="1274" fetchpriority="high"></a>
+      <div class="tx">
+        <span class="mono">Dossier · 10 páginas</span>
+        <h2><a href="/new-wave">New Wave</a></h2>
+        <p>Qué es New Wave, cómo funciona el concurso, las ediciones, los artistas, las cifras y las formas de colaborar.</p>
+        <div class="acts"><a class="btn btn-p" href="/new-wave">Leer</a><a class="btn btn-o" href="/pdf/New-Wave-Dossier.pdf" download aria-label="Descargar el dossier de New Wave en PDF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg> PDF</a></div>
+      </div>
+    </article>
+    <article class="doc" data-tilt>
+      <a class="cover" href="/lab" tabindex="-1" aria-hidden="true"><img src="/paginas/lab-01-900.webp" alt="" width="900" height="1274"></a>
+      <div class="tx">
+        <span class="mono">Dossier · 6 páginas</span>
+        <h2><a href="/lab">New Wave Lab</a></h2>
+        <p>Charlas y masterclass: la idea, los formatos, las áreas que queremos cubrir y cómo traerlo a tu espacio.</p>
+        <div class="acts"><a class="btn btn-p" href="/lab">Leer</a><a class="btn btn-o" href="/pdf/New-Wave-Lab-Dossier.pdf" download aria-label="Descargar el dossier de New Wave Lab en PDF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg> PDF</a></div>
+      </div>
+    </article>
+    </section>
+    <div class="pad"><section class="talk" aria-label="Contacto">
+  <h2>Hablemos</h2>
+  <p>Para una colaboración, una contratación, una entrevista o simplemente para saber más.</p>
+  <div class="acts"><a class="btn btn-p" href="mailto:info.wearenewwave@gmail.com">Escríbenos</a><a class="btn btn-o" href="https://www.instagram.com/weare_newwave/" target="_blank" rel="noopener">Instagram @weare_newwave</a></div>
+</section></div>
   </div>
-</nav>
-
-<header class="hero">
-  <div class="wrap">
-    <div class="intro">
-      <div class="iso-stage">
-        <div class="iso" id="iso">
-          <img class="dark-only" src="brand/isotipo-dark.png" alt="Isotipo New Wave" draggable="false">
-          <img class="light-only" src="brand/isotipo-light.png" alt="Isotipo New Wave" draggable="false">
-        </div>
-      </div>
-      <div class="wordmark">
-        <img class="dark-only" src="brand/logo-dark.png" alt="New Wave">
-        <img class="light-only" src="brand/logo-light.png" alt="New Wave">
-        <span class="lab-big">LAB</span>
-      </div>
-      <span class="drag-hint">arrástralo →</span>
-    </div>
-    <div class="hero-content">
-      <p class="eyebrow">Programa de formación · Canarias</p>
-      <h1 class="hero-title">Formar a la nueva ola<em>de la música electrónica</em></h1>
-      <p class="hero-sub">Un programa itinerante de masterclasses, talleres y charlas con profesionales de la escena. Lleva a cada isla una formación en música electrónica que hoy apenas existe, desde el primer contacto con una cabina hasta cómo vivir de ello.</p>
-      <div class="btn-row">
-        <a href="#programa" class="btn btn-primary">Ver el programa</a>
-        <a href="#impacto" class="btn btn-outline">Qué aporta al territorio</a>
-      </div>
-      <div class="hero-meta">
-        <div><b>7</b>islas en la hoja de ruta</div>
-        <div><b>10</b>áreas formativas</div>
-        <div><b>5</b>formatos combinables</div>
-        <div><b>&lt;15.000&nbsp;€</b>por edición insular</div>
-      </div>
-    </div>
-  </div>
-</header>
-
-<main class="wrap">
-
-  <section style="padding-top:clamp(1rem,3vw,2rem)">
-    <div class="mission">
-      <img class="ghost" src="brand/isotipo-dark.png" alt="">
-      <p class="eyebrow">La idea</p>
-      <p class="mission-quote">La música no tiene dueños, tiene futuro. Y el futuro se aprende.</p>
-      <p class="mission-sub">New Wave lleva desde 2025 dando su primer escenario a artistas emergentes. New Wave Lab es el paso siguiente: un espacio para seguir aprendiendo, abierto a quien ya ha participado, a quien empieza y a cualquier persona con curiosidad. Lo imparten productores, DJs, promotores y responsables de salas en activo, con enfoque profesional.</p>
-    </div>
-  </section>
-
-  <!-- 01 CONTEXTO -->
-  <section class="section" id="contexto">
-    <div class="section-head">
-      <p class="eyebrow">01 · Por qué ahora</p>
-      <h2>Un sector que crece, un talento que no tiene escuela</h2>
-      <p>La música electrónica es una industria global en expansión, y Canarias ya tiene artistas y clubes que compiten fuera. Lo que falta es un camino formativo para que los jóvenes de las islas puedan convertir esa afición en profesión.</p>
-    </div>
-
-    <div class="stat-grid" id="stats">
-      <button class="stat" type="button">
-        <span class="num">15.100 M$</span>
-        <span class="lbl">Valor de la industria mundial de la música electrónica en 2025, con un crecimiento del 7 %.</span>
-        <span class="why">Es un sector económico consolidado y en crecimiento, no un nicho. Formar profesionales locales permite que una parte de ese valor se quede en las islas.</span>
-        <span class="src">IMS Electronic Music Business Report 2025/26</span>
-      </button>
-      <button class="stat" type="button">
-        <span class="num">+6.390 M€</span>
-        <span class="lbl">Impacto económico de la música en vivo en España en 2025 si se incluye la electrónica en clubes.</span>
-        <span class="why">Sin la electrónica en clubes, los conciertos gratuitos y la clásica, la cifra sería de 5.812 M€. La música en directo es un motor económico de primer orden.</span>
-        <span class="src">Impacto Económico de la Música en Vivo en España, 2026</span>
-      </button>
-      <button class="stat" type="button">
-        <span class="num">Top 5</span>
-        <span class="lbl">España está entre los cinco países con mayor escena electrónica del mundo: 2.651 eventos al año.</span>
-        <span class="why">La demanda de profesionales (DJs, productores, técnicos, promotores) existe a escala nacional. Formar en Canarias abre esa puerta a los artistas de las islas.</span>
-        <span class="src">Informe PULSO 2026</span>
-      </button>
-      <button class="stat" type="button">
-        <span class="num">842</span>
-        <span class="lbl">Empleos equivalentes que genera la industria musical canaria, con 65 M€ de producción.</span>
-        <span class="why">Son datos de la patronal del sector: más de 60 empresas. Un tejido real que necesita cantera profesional para crecer.</span>
-        <span class="src">Asociación de la Industria Musical Canaria, 2026</span>
-      </button>
-      <button class="stat" type="button">
-        <span class="num">3,6 %</span>
-        <span class="lbl">Del empleo total en España es cultural: 771.000 personas, un 6,6 % más que el año anterior.</span>
-        <span class="why">El empleo cultural crece más que la media y cada vez es más estable. Formar en profesiones culturales es política de empleo.</span>
-        <span class="src">Estadística de Empleo Cultural (EPA), 2024</span>
-      </button>
-      <button class="stat" type="button">
-        <span class="num">+8,9 %</span>
-        <span class="lbl">Crecimiento interanual del empleo en actividades artísticas, recreativas y de entretenimiento en Canarias (enero 2026).</span>
-        <span class="why">Es de las ramas que más crecen en el archipiélago, impulsada por eventos culturales, festivales y turismo.</span>
-        <span class="src">Análisis de afiliación, Gabinete Técnico CCOO Canarias</span>
-      </button>
-      <button class="stat" type="button">
-        <span class="num">≈10.000 €</span>
-        <span class="lbl">Salario neto medio anual de una persona de 16 a 29 años en Canarias, de los más bajos de España.</span>
-        <span class="why">La juventud canaria necesita salidas profesionales nuevas y de más valor. Las industrias creativas son una de ellas.</span>
-        <span class="src">Observatorio de Emancipación, Consejo de la Juventud de España</span>
-      </button>
-      <button class="stat" type="button">
-        <span class="num">1 de 4</span>
-        <span class="lbl">DJs tiene actuaciones regulares. La mayoría se queda en el ámbito amateur.</span>
-        <span class="why">El salto de la afición a la profesión no es técnico: es conocimiento de la industria, de la marca personal y de la contratación. Eso es lo que enseña el Lab.</span>
-        <span class="src">Global DJ Census (encuesta mundial a DJs)</span>
-      </button>
-    </div>
-    <p class="hint">Toca cada dato para ver por qué importa.</p>
-
-    <div class="gap-panel">
-      <div>
-        <h3>Canarias ya exporta talento electrónico</h3>
-        <p>Artistas nacidos en Tenerife pinchan hoy en clubes de referencia de Europa, y en 2026 un club del sur de la isla entró por primera vez en el <strong>Top 100 mundial de DJ Mag (puesto 76)</strong>: el primer club canario en conseguirlo. El talento y la escena existen.</p>
-      </div>
-      <div>
-        <h3>Pero el camino es autodidacta</h3>
-        <p>Los programas públicos para jóvenes músicos se han centrado tradicionalmente en la música clásica, orquestal y reglada. <strong>La electrónica, el género con más eventos y más público joven, apenas tiene itinerarios formativos específicos</strong>. Hoy, quien quiere dedicarse a ella aprende solo, sin red y sin saber cómo funciona la industria.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 02 QUÉ ES -->
-  <section class="section" id="que-es">
-    <div class="section-head">
-      <p class="eyebrow">02 · Qué es New Wave Lab</p>
-      <h2>Tres pilares, un mismo objetivo: profesionalizar</h2>
-      <p>New Wave son los eventos y el concurso que lanza a nuevos artistas. New Wave Lab es la formación que les acompaña antes y después del escenario, abierta a todo el mundo.</p>
-    </div>
-    <div class="pillars">
-      <div class="pillar"><span class="k">PILAR 01</span><h3>Formación</h3><p>Talleres prácticos en cabina y estudio, por niveles (iniciación, intermedio y avanzado), en grupos reducidos y con equipos profesionales.</p></div>
-      <div class="pillar"><span class="k">PILAR 02</span><h3>Masterclass</h3><p>Sesiones con productores, DJs, promotores y responsables de salas que cuentan, desde dentro, cómo funciona la profesión.</p></div>
-      <div class="pillar"><span class="k">PILAR 03</span><h3>Cultura</h3><p>Charlas, mesas redondas y sesiones de escucha sobre la historia de la electrónica, la escena canaria y los retos del sector.</p></div>
-    </div>
-  </section>
-
-  <!-- 03 PROGRAMA -->
-  <section class="section" id="programa">
-    <div class="section-head">
-      <p class="eyebrow">03 · Programa</p>
-      <h2>10 áreas: del primer beat a vivir de ello</h2>
-      <p>Cada edición se arma a medida del territorio combinando estas áreas. Toca cada una para ver qué incluye.</p>
-    </div>
-    <div class="tabs" role="tablist" id="tabs"></div>
-    <div class="module" id="module" role="tabpanel"></div>
-  </section>
-
-  <!-- 04 EQUIPO DOCENTE -->
-  <section class="section" id="equipo">
-    <div class="section-head">
-      <p class="eyebrow">04 · Equipo docente</p>
-      <h2>Profesionales en activo, de aquí</h2>
-      <p>El Lab lo imparten artistas y profesionales canarios que trabajan hoy en la escena. Cada euro invertido en ponentes se queda en el tejido cultural de las islas.</p>
-    </div>
-    <div class="speakers">
-      <div class="speaker"><span class="area">Imagen y marca de artista</span><h3>Héctor Couto &amp; Camila</h3><p>DJ y productor nacido en Tenerife con trayectoria internacional, y diseñadora gráfica responsable de su identidad de marca y redes. Explican cómo se construye la imagen de un artista desde dentro.</p></div>
-      <div class="speaker"><span class="area">Producción musical</span><h3>Alex Wellmann</h3><p>Productor y DJ de house y tech house, habitual en los carteles de la isla. Tips para empezar a producir y un nivel avanzado para quien ya tiene base.</p></div>
-      <div class="speaker"><span class="area">Técnica de DJ</span><h3>Kevin Deep</h3><p>DJ y productor tinerfeño de minimal y deep tech con lanzamientos en sellos internacionales. Mezcla, estructura de sesión y lectura de pista.</p></div>
-      <div class="speaker"><span class="area">Redes sociales</span><h3>Castion</h3><p>DJ y productor nacido en Tenerife y residente en un club de referencia. Superó las 100.000 escuchas en Spotify en su primer mes como artista. Estrategia y crecimiento en redes.</p></div>
-      <div class="speaker"><span class="area">Promoción y contratación</span><h3>Gabri</h3><p>Promotor de eventos de música electrónica y cofundador de New Wave. Qué mira un promotor al contratar a un DJ nuevo y cómo se arma un cartel.</p></div>
-      <div class="speaker more"><span class="area">Y más perfiles</span><h3>Por incorporar</h3><p>Responsables de salas, técnicos de sonido e iluminación, profesionales de sellos y distribución y asesoría para artistas, según el programa de cada isla.</p></div>
-    </div>
-    <p class="note">Equipo propuesto, sujeto a confirmación de agenda en cada edición. La dirección del programa corre a cargo de Gabri y Elisa, fundadores de New Wave.</p>
-  </section>
-
-  <!-- 05 FORMATOS -->
-  <section class="section" id="formatos">
-    <div class="section-head">
-      <p class="eyebrow">05 · Formatos</p>
-      <h2>Piezas que se combinan</h2>
-      <p>Desde una masterclass suelta hasta un intensivo de varios días. Cada entidad elige el formato que encaja con su presupuesto y su público.</p>
-    </div>
-    <div class="formats" id="formats"></div>
-    <div class="fmt-detail" id="fmtDetail"></div>
-  </section>
-
-  <!-- 06 TERRITORIO -->
-  <section class="section" id="territorio">
-    <div class="section-head">
-      <p class="eyebrow">06 · Territorio</p>
-      <h2>Empieza en Tenerife, llega a las siete islas</h2>
-      <p>El Lab nace itinerante: lleva la formación a donde está la gente, también a las islas y municipios donde la oferta cultural para jóvenes es menor. Toca una isla.</p>
-    </div>
-    <div class="map-wrap">
-      <div class="map-card">
-        <svg class="map-svg" viewBox="0 0 640 320" id="map" aria-label="Mapa esquemático de Canarias">
-          <defs>
-            <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="var(--line)"/></pattern>
-          </defs>
-          <rect x="0" y="0" width="640" height="320" rx="20" fill="url(#dots)"/>
-        </svg>
-        <div class="legend">
-          <span><i style="background:var(--accent)"></i>Fase 1 · piloto</span>
-          <span><i style="background:var(--accent2)"></i>Fase 2</span>
-          <span><i style="background:color-mix(in srgb,var(--accent2) 45%,var(--surface3))"></i>Fase 3</span>
-          <span style="margin-left:auto">esquema no a escala</span>
-        </div>
-      </div>
-      <div class="island-panel" id="islandPanel"></div>
-    </div>
-  </section>
-
-  <!-- 07 ALCANCE -->
-  <section class="section" id="alcance">
-    <div class="section-head">
-      <p class="eyebrow">07 · Alcance</p>
-      <h2>¿A cuánta gente llega?</h2>
-      <p>Calcula el alcance de una edición. La base son los jóvenes de 16 a 29 años de cada isla; el porcentaje de interés es un escenario ajustable, no un dato oficial.</p>
-    </div>
-    <div class="calc">
-      <div>
-        <span class="lab">Islas incluidas</span>
-        <div class="isl-chips" id="islChips"></div>
-        <div class="ctrl">
-          <label for="pct">Jóvenes interesados en la electrónica (escenario)</label>
-          <div class="ctrl-row"><input type="range" id="pct" min="0.5" max="5" step="0.5" value="1"><output id="pctOut">1 %</output></div>
-        </div>
-        <div class="ctrl">
-          <label for="jor">Jornadas por isla y año</label>
-          <div class="ctrl-row"><input type="range" id="jor" min="1" max="6" step="1" value="2"><output id="jorOut">2</output></div>
-        </div>
-        <div class="ctrl">
-          <label for="afo">Plazas por jornada</label>
-          <div class="ctrl-row"><input type="range" id="afo" min="20" max="150" step="10" value="60"><output id="afoOut">60</output></div>
-        </div>
-      </div>
-      <div class="results">
-        <div class="res"><div class="n" id="rYoung">0</div><div class="l">jóvenes de 16 a 29 años en las islas elegidas</div></div>
-        <div class="res"><div class="n" id="rInt">0</div><div class="l">personas con interés potencial (escenario)</div></div>
-        <div class="res"><div class="n" id="rSeats">0</div><div class="l">plazas de formación al año</div></div>
-        <div class="res"><div class="n" id="rHours">0</div><div class="l">horas de formación impartidas</div></div>
-        <div class="res"><div class="n" id="rPros">0</div><div class="l">contrataciones de profesionales locales</div></div>
-        <div class="res"><div class="n" id="rCover">0 %</div><div class="l">del público potencial atendido</div></div>
-        <div class="res wide"><div class="n" id="rLine">—</div><div class="l" id="rLineSub"></div></div>
-      </div>
-      <p class="calc-note">Jóvenes por isla: población a 1 de enero de 2024 por el peso de la población de 16 a 29 años en Canarias (15,6 %). Se supone que cada jornada dura unas 6 horas e implica unos 4 profesionales locales (ponentes y técnicos). Son cifras orientativas para dimensionar cada edición.</p>
-    </div>
-  </section>
-
-  <!-- 08 IMPACTO -->
-  <section class="section" id="impacto">
-    <div class="section-head">
-      <p class="eyebrow">08 · Impacto</p>
-      <h2>Qué gana el territorio que invierte</h2>
-      <p>Cada edición del Lab es una inversión en empleo, en talento y en cultura joven, con resultados que se miden y se entregan.</p>
-    </div>
-    <div class="impact">
-      <div class="imp">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg>
-        <h3>Empleo y profesionalización</h3>
-        <p>Convierte una afición muy extendida en una salida laboral: contratación, autoempleo, producción, técnica de sonido, promoción y gestión de eventos.</p>
-      </div>
-      <div class="imp">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-7-11a7 7 0 0 1 14 0c0 6.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
-        <h3>Retención de talento</h3>
-        <p>Da a los jóvenes de cada isla razones y herramientas para desarrollar su carrera sin tener que irse fuera para formarse.</p>
-      </div>
-      <div class="imp">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
-        <h3>Economía local</h3>
-        <p>Ponentes, técnicos, salas y proveedores son de las islas. La inversión circula en el tejido cultural local en lugar de salir del territorio.</p>
-      </div>
-      <div class="imp">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.3 11l7.4-3.8M8.3 13l7.4 3.8"/></svg>
-        <h3>Cohesión territorial</h3>
-        <p>Un formato itinerante que llega a islas no capitalinas y municipios pequeños, con la misma calidad que en las capitales.</p>
-      </div>
-      <div class="imp">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-        <h3>Cultura joven y ocio saludable</h3>
-        <p>Una alternativa de ocio formativo para jóvenes, que además incluye contenidos sobre salud auditiva y bienestar en la vida nocturna.</p>
-      </div>
-      <div class="imp">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><circle cx="17" cy="9" r="2.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M15 20a5 5 0 0 1 6.5-4.8"/></svg>
-        <h3>Igualdad de oportunidades</h3>
-        <p>Formación accesible y abierta a cualquier edad y origen, con impulso específico a la presencia de mujeres en cabina y en la industria.</p>
-      </div>
-    </div>
-
-    <div class="kpi">
-      <div class="kpi-row"><span>Indicador</span><span>Cómo se mide</span><span>Se entrega en</span></div>
-      <div class="kpi-row"><b>Participantes</b><span>Inscripción: edad, isla, municipio, género</span><span>Memoria final</span></div>
-      <div class="kpi-row"><b>Horas de formación</b><span>Registro de asistencia por sesión</span><span>Memoria final</span></div>
-      <div class="kpi-row"><b>Alcance territorial</b><span>% de participantes de fuera de la capital insular</span><span>Memoria final</span></div>
-      <div class="kpi-row"><b>Profesionales locales contratados</b><span>Ponentes, técnicos y proveedores de la isla</span><span>Memoria final</span></div>
-      <div class="kpi-row"><b>Satisfacción</b><span>Encuesta al terminar cada sesión</span><span>Memoria final</span></div>
-      <div class="kpi-row"><b>Inserción a 6 meses</b><span>Actuaciones conseguidas, temas publicados, proyectos iniciados</span><span>Informe de seguimiento</span></div>
-      <div class="kpi-row"><b>Difusión</b><span>Alcance en redes, prensa y contenido audiovisual de cada jornada</span><span>Memoria final</span></div>
-    </div>
-  </section>
-
-  <!-- 09 AVAL -->
-  <section class="section" id="aval">
-    <div class="section-head">
-      <p class="eyebrow">09 · Quién lo hace</p>
-      <h2>Un proyecto que ya funciona</h2>
-      <p>New Wave Lab no parte de cero: se apoya en la comunidad, la convocatoria y el alcance que New Wave ha construido desde 2025.</p>
-    </div>
-    <div class="track">
-      <div class="tile"><span class="num">8</span><span class="lbl">ediciones celebradas desde octubre de 2025</span></div>
-      <div class="tile"><span class="num">7</span><span class="lbl">artistas emergentes lanzados a través del concurso</span></div>
-      <div class="tile"><span class="num">9.137</span><span class="lbl">votos del público en 7 concursos</span></div>
-      <div class="tile"><span class="num">713.714</span><span class="lbl">visualizaciones de contenido en Instagram</span></div>
-      <div class="tile"><span class="num">100–200</span><span class="lbl">asistentes por edición</span></div>
-    </div>
-    <div class="track-text">
-      <p class="pull">"Si quieres pinchar, móntate tu propia marca". Es lo que le dijeron a Gabri cuando empezaba, y New Wave nació para que nadie más tenga que oírlo.</p>
-      <p>Los siete ganadores del concurso siguen activos en la escena y han conseguido nuevas actuaciones. La alta participación en cada votación demuestra que <strong>existe una comunidad joven, numerosa y comprometida</strong> que quiere entrar en la música electrónica. El Lab responde a lo que esa comunidad pide: aprender a hacerlo bien.</p>
-    </div>
-  </section>
-
-  <!-- 10 ESPACIOS -->
-  <section class="section" id="espacios">
-    <div class="section-head">
-      <p class="eyebrow">10 · Espacios</p>
-      <h2>Donde ya hay sonido, hay aula</h2>
-      <p>El Lab se celebra en espacios que ya existen en cada isla, buscando siempre aprender en condiciones reales.</p>
-    </div>
-    <div class="spaces">
-      <div class="space"><h4>Clubes y salas</h4><p>En horario no comercial. El alumnado practica con el equipo profesional que encontrará en su primera actuación.</p><span class="tag">talleres en cabina</span></div>
-      <div class="space"><h4>Espacios culturales</h4><p>Auditorios, centros culturales y salas polivalentes para masterclasses y charlas con más aforo.</p><span class="tag">masterclass · charlas</span></div>
-      <div class="space"><h4>Centros juveniles</h4><p>Cercanía con el público objetivo y facilidad de acceso en municipios pequeños.</p><span class="tag">iniciación</span></div>
-      <div class="space"><h4>Centros educativos y FP</h4><p>Colaboración con ciclos de sonido, imagen o comunicación para sumar alumnado y prácticas.</p><span class="tag">itinerarios</span></div>
-    </div>
-    <div class="zero">
-      <b>0 €</b>
-      <p>en equipamiento: el programa se apoya en la infraestructura técnica ya instalada en salas y espacios de cada isla. La inversión va íntegra a contenido, profesionales y difusión.</p>
-    </div>
-  </section>
-
-  <!-- 11 CÓMO SE CONTRATA -->
-  <section class="section" id="contratacion">
-    <div class="section-head">
-      <p class="eyebrow">11 · Cómo se pone en marcha</p>
-      <h2>Fácil de contratar, fácil de justificar</h2>
-      <p>Cada edición se diseña para encajar en una contratación ágil y entregar todo lo necesario para justificarla.</p>
-    </div>
-    <div class="steps">
-      <div class="step"><span class="n">01</span><h4>Diagnóstico</h4><p>Reunión con la entidad para conocer el público, el territorio y los objetivos.</p></div>
-      <div class="step"><span class="n">02</span><h4>Propuesta a medida</h4><p>Programa, formatos, calendario, espacios y presupuesto cerrado.</p></div>
-      <div class="step"><span class="n">03</span><h4>Contratación</h4><p>Contrato de servicios con un valor estimado por debajo del umbral del contrato menor.</p></div>
-      <div class="step"><span class="n">04</span><h4>Ejecución y difusión</h4><p>Inscripciones, producción, impartición y comunicación de cada jornada.</p></div>
-      <div class="step"><span class="n">05</span><h4>Memoria de impacto</h4><p>Informe con indicadores, fotos y vídeo, listo para justificar la inversión.</p></div>
-    </div>
-    <div class="legal">
-      <div class="big">&lt;15.000 €<small>VALOR ESTIMADO · IGIC NO INCLUIDO</small></div>
-      <p>Cada edición insular se dimensiona por debajo del límite del <strong>contrato menor de servicios</strong> (art. 118 de la Ley 9/2017 de Contratos del Sector Público), con una duración inferior a un año. Así la puesta en marcha es ágil y el programa puede replicarse isla a isla con entidades distintas.</p>
-    </div>
-    <div class="packs">
-      <div class="pack"><span class="badge">PACK JORNADA</span><h3>Un día de Lab</h3><p>La forma más rápida de llevar el Lab a un municipio o una isla.</p><ul><li>1 jornada de unas 6 horas</li><li>Masterclass + taller + charla</li><li>Showcase opcional al cierre</li></ul></div>
-      <div class="pack feat"><span class="badge">PACK CICLO · RECOMENDADO</span><h3>Itinerario anual</h3><p>Continuidad a lo largo del año, de la iniciación al nivel avanzado.</p><ul><li>4 jornadas, una por trimestre</li><li>Recorre las 10 áreas del programa</li><li>Seguimiento del alumnado</li></ul></div>
-      <div class="pack"><span class="badge">PACK INTENSIVO</span><h3>Bootcamp</h3><p>Formación intensiva para un grupo reducido con potencial profesional.</p><ul><li>2–3 días seguidos</li><li>Grupo de 10–15 personas</li><li>Cierre con actuación en club</li></ul></div>
-    </div>
-  </section>
-
-  <!-- 12 HOJA DE RUTA -->
-  <section class="section" id="ruta">
-    <div class="section-head">
-      <p class="eyebrow">12 · Hoja de ruta</p>
-      <h2>Paso a paso</h2>
-      <p>Una propuesta de despliegue progresivo, medible en cada fase.</p>
-    </div>
-    <div class="road">
-      <div class="mile"><span class="when">Fase 1 · primer semestre 2027</span><h4>Piloto en Tenerife</h4><p>Primeras jornadas, ajuste del programa y primera memoria de impacto con datos reales.</p></div>
-      <div class="mile"><span class="when">Fase 2 · segundo semestre 2027</span><h4>Gran Canaria, Lanzarote y Fuerteventura</h4><p>Ediciones insulares con ponentes locales de cada isla junto al equipo base.</p></div>
-      <div class="mile"><span class="when">Fase 3 · 2028</span><h4>La Palma, La Gomera y El Hierro</h4><p>Formato adaptado a islas con menos población, complementado con contenido online.</p></div>
-      <div class="mile"><span class="when">A medio plazo</span><h4>Circuito canario estable y salto fuera</h4><p>Un calendario anual en todo el archipiélago y, más adelante, ediciones en otras comunidades.</p></div>
-    </div>
-  </section>
-
-  <section class="section" style="padding-top:1rem">
-    <div class="close">
-      <h2>Invertir en la nueva ola</h2>
-      <p>Cada joven que aprende a convertir su pasión en profesión es talento que se queda, empleo que se crea y cultura que crece en su isla.</p>
-      <div class="contact">
-        <b>Gabriel Hernández · Gabri</b>
-        <span>Dirección de New Wave Lab</span>
-        <span>682 923 104</span>
-      </div>
-    </div>
-  </section>
-
-  <section class="sources">
-    <h5>Fuentes de los datos</h5>
-    <ol>
-      <li><a href="https://www.internationalmusicsummit.com/news/ims-electronic-music-business-report-2025-26">IMS Electronic Music Business Report 2025/26</a> (MIDiA Research, abril 2026).</li>
-      <li><a href="https://www.corresponsables.com/actualidad/la-musica-en-vivo-genero-casi-6-000-millones-de-euros-de-actividad-economica-en-espana-durante-el-pasado-ano/">Impacto Económico de la Música en Vivo en España, edición 2026</a> (SFTL e INCENTIVA Music).</li>
-      <li><a href="https://lavozdeibiza.com/?p=200250">Informe PULSO 2026</a> (Superstruct Entertainment, Omnicom Media y Fever).</li>
-      <li><a href="https://diariodeavisos.elespanol.com/2026/07/aimca-recorte-subvenciones-culturales-cabildo-tenerife/">Datos de la Asociación de la Industria Musical Canaria</a> (julio 2026).</li>
-      <li><a href="https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/cultura/paginas/2025/200225-empleo-cultural-2024.aspx">Estadística de empleo cultural 2024</a> (explotación de la EPA).</li>
-      <li><a href="https://canarias.ccoo.es/05b24bb75282d23e92fc52ca0662bb55000069.pdf">Análisis del mercado laboral canario, enero 2026</a> (Gabinete Técnico CCOO Canarias).</li>
-      <li><a href="https://www.eldiario.es/canariasahora/sociedad/paradoja-canaria-segundo-territorio-jovenes-emancipados-pese-deben-destinar-sueldo_1_11585159.html">Observatorio de Emancipación</a> (Consejo de la Juventud de España) y <a href="https://radiolaspalmas.com/cmsAdmin/uploads/2023_2SEM_Canarias.pdf">informe autonómico de Canarias</a>: 358.220 jóvenes de 16 a 29 años, el 15,6 % de la población.</li>
-      <li><a href="https://www.digitaldjtips.com/2022/03/here-are-the-results-from-our-2022-census-the-biggest-dj-survey-in-the-world/">Global DJ Census 2022</a> (Digital DJ Tips).</li>
-      <li><a href="https://rtvc.es/canarias-crece-en-poblacion-19-noviembre-2/">Población por islas a 1 de enero de 2024</a> (INE, vía RTVC).</li>
-      <li><a href="https://djmag.com/TOP100CLUBS">DJ Mag Top 100 Clubs 2026</a>.</li>
-      <li><a href="https://contratos.gobierto.es/preguntas/5debnlm2">Límite del contrato menor de servicios</a> (art. 118 LCSP).</li>
-      <li>Datos propios de New Wave: exportación oficial de Instagram (oct. 2025 – nov. 2026) y registros de votación de los concursos.</li>
-    </ol>
-  </section>
-
 </main>
-
-<footer class="wrap">
-  <img class="dark-only" src="brand/logo-dark.png" alt="New Wave">
-  <img class="light-only" src="brand/logo-light.png" alt="New Wave">
-  <span>New Wave Lab · Dossier de proyecto · 2026</span>
-</footer>
-
+<footer><div class="wrap"><span class="mono">New Wave · Tenerife · info.wearenewwave@gmail.com</span><span class="s">Porque la música no tiene dueños, tiene futuro</span></div></footer>
 <script>
 (function(){
-  "use strict";
-  var root=document.documentElement;
-
-  /* theme */
-  var themeBtn=document.getElementById('themeBtn');
-  function label(){var t=root.getAttribute('data-theme');themeBtn.textContent='MODO · '+(t==='dark'?'OSCURO':t==='light'?'CLARO':'AUTO');}
-  try{var s=localStorage.getItem('nwlab-theme');if(s)root.setAttribute('data-theme',s);}catch(e){}
-  label();
-  themeBtn.addEventListener('click',function(){
-    var c=root.getAttribute('data-theme');var n=c==='dark'?'light':c==='light'?null:'dark';
-    if(n)root.setAttribute('data-theme',n);else root.removeAttribute('data-theme');
-    try{n?localStorage.setItem('nwlab-theme',n):localStorage.removeItem('nwlab-theme');}catch(e){}
-    label();
+  var fine = window.matchMedia && matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var calm = window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
+  document.querySelectorAll('[data-tilt]').forEach(function(el){
+    var set = function(e){
+      var r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      el.style.setProperty('--gx', (x * 100).toFixed(1) + '%'); el.style.setProperty('--gy', (y * 100).toFixed(1) + '%');
+      if (fine && !calm) { el.style.setProperty('--ry', ((x - .5) * 10).toFixed(2) + 'deg'); el.style.setProperty('--rx', ((.5 - y) * 7).toFixed(2) + 'deg'); }
+      el.classList.add('tilt');
+    };
+    var off = function(){ el.classList.remove('tilt'); el.style.removeProperty('--rx'); el.style.removeProperty('--ry'); };
+    el.addEventListener('pointermove', function(e){ if (e.pointerType !== 'touch') set(e); }, {passive:true});
+    el.addEventListener('pointerdown', function(e){ if (e.pointerType === 'touch') { set(e); setTimeout(off, 600); } }, {passive:true});
+    el.addEventListener('pointerleave', off);
   });
-
-  /* isotipo drag */
-  var iso=document.getElementById('iso'),drag=false,lastX=0,deg=0;
-  iso.addEventListener('pointerdown',function(e){drag=true;iso.style.animation='none';lastX=e.clientX;try{iso.setPointerCapture(e.pointerId);}catch(_){}});
-  window.addEventListener('pointermove',function(e){if(!drag)return;deg+=(e.clientX-lastX)*0.6;lastX=e.clientX;iso.style.transform='rotateY('+deg+'deg)';});
-  window.addEventListener('pointerup',function(){if(!drag)return;drag=false;iso.style.setProperty('--offset',deg+'deg');iso.style.transform='';iso.style.animation='spin3d 14s linear infinite';});
-
-  /* stats toggle */
-  document.querySelectorAll('.stat').forEach(function(b){b.addEventListener('click',function(){b.classList.toggle('open');});});
-
-  /* program */
-  var modules=[
-    {t:'Producción',title:'Producción musical',desc:'De la idea al tema terminado. Un nivel de iniciación para empezar a producir desde cero y un nivel avanzado para quien ya tiene base.',items:['Primeros pasos: DAW, flujo de trabajo y estructura de un tema','Sonido de club: ritmo, bajo, groove y arreglo','Nivel avanzado: mezcla, mastering y referencia profesional','Herramientas actuales: stems e inteligencia artificial aplicadas a la producción'],lv:['Iniciación','Avanzado'],who:'Alex Wellmann',role:'Productor y DJ de house y tech house',value:'La producción propia es lo que diferencia a un DJ y abre la puerta a sellos y actuaciones fuera de las islas.'},
-    {t:'Técnica DJ',title:'Técnica de DJ',desc:'Lo que hace que una sesión funcione: mezcla, selección, estructura y lectura de pista, en cabina y con equipo profesional.',items:['Beatmatching, fraseo y transiciones','Construir una sesión: energía, narrativa y tiempos','Equipo de club: reproductores, mesa y monitorización','Leer la pista y adaptarse al público'],lv:['Iniciación','Intermedio','Avanzado'],who:'Kevin Deep',role:'DJ y productor tinerfeño de minimal y deep tech',value:'Practicar en el equipo profesional que se encontrarán en su primera actuación reduce la barrera de entrada.'},
-    {t:'Conseguir bolos',title:'Industria: cómo conseguir bolos',desc:'Promotores y responsables de salas explican qué ven al contratar a un DJ nuevo y cómo se monta un cartel.',items:['Qué mira un promotor antes de contratar','Cómo se construye un lineup y por qué','Presentarse a una sala: dossier, mezcla de presentación y trato profesional','Residencias, fechas y relación a largo plazo con un club'],lv:['Todos los niveles'],who:'Gabri + responsables de salas',role:'Promotor de eventos de electrónica y cofundador de New Wave',value:'Es la información que más falta y la que convierte el talento en actuaciones pagadas.'},
-    {t:'Imagen',title:'Imagen y marca de artista',desc:'Cómo se construye la identidad de un DJ: concepto, estética, fotografía y coherencia visual.',items:['Encontrar tu concepto de artista','Identidad visual: logotipo, colores, tipografía y fotografía','Press kit y presentación profesional','Trabajar en equipo con diseño y comunicación'],lv:['Todos los niveles'],who:'Héctor Couto & Camila',role:'DJ y productor internacional nacido en Tenerife, y diseñadora gráfica',value:'Una marca clara multiplica las oportunidades: los promotores contratan artistas, no solo sesiones.'},
-    {t:'Redes',title:'Redes sociales y comunicación',desc:'Estrategia digital para artistas: contenido, constancia, crecimiento y datos.',items:['Qué publicar y con qué frecuencia','Vídeo corto: grabar y editar contenido desde cabina','Plataformas de escucha: perfiles, listas y lanzamientos','Leer las estadísticas y aprender de ellas'],lv:['Iniciación','Intermedio'],who:'Castion',role:'DJ y productor nacido en Tenerife, residente en un club de referencia',value:'Hoy las redes son el primer escaparate y, muchas veces, el criterio con el que se contrata.'},
-    {t:'Lanzar un tema',title:'Del estudio al sello',desc:'El proceso completo desde que tienes un tema terminado hasta que se publica.',items:['Cómo elegir y contactar sellos','Envío de demos y negociación básica','Distribución digital, plataformas y lanzamiento','Derechos de autor y registro de obras'],lv:['Intermedio','Avanzado'],who:'Profesional de sello y distribución',role:'Por confirmar en cada edición',value:'Publicar en sellos es la vía para que la música hecha en Canarias se escuche fuera.'},
-    {t:'Profesión',title:'Profesionalización del artista',desc:'La parte que nadie cuenta: cómo trabajar de forma legal y sostenible.',items:['Alta como autónomo y opciones de facturación','Contratos de actuación: qué revisar','Cachés, presupuestos y negociación','Entidades de gestión y cobro de derechos'],lv:['Todos los niveles'],who:'Asesoría especializada en cultura',role:'Por confirmar en cada edición',value:'Formalizar la actividad crea empleo declarado y protege a los artistas.'},
-    {t:'Oficios técnicos',title:'Oficios técnicos de la noche',desc:'Sonido, iluminación, visuales y producción: los empleos que hacen posible cada evento.',items:['Técnica de sonido en directo y en club','Iluminación y visuales para música electrónica','Producción y logística de eventos','Seguridad y gestión de aforos'],lv:['Iniciación'],who:'Técnicos de sala y producción',role:'Por confirmar en cada edición',value:'Abre salidas profesionales más allá de la cabina, con mucha demanda en una tierra de eventos y turismo.'},
-    {t:'Salud',title:'Salud del artista',desc:'Una carrera larga depende de cuidarse: oído, descanso y salud mental en la vida nocturna.',items:['Protección auditiva y monitorización segura','Descanso, viajes y horarios nocturnos','Presión, ansiedad y salud mental en la industria','Ocio responsable'],lv:['Todos los niveles'],who:'Profesionales sanitarios y artistas',role:'Por confirmar en cada edición',value:'Une formación cultural y prevención, una línea de interés para salud pública y juventud.'},
-    {t:'Cultura',title:'Cultura electrónica',desc:'Historia, contexto y comunidad: entender de dónde viene la música que se pincha.',items:['Historia del house y la electrónica de baile','La escena canaria: pioneros, clubes y presente','Sesiones de escucha comentadas','Mujeres en cabina y diversidad en la industria'],lv:['Abierto al público'],who:'Artistas, periodistas y referentes locales',role:'Formato charla y mesa redonda',value:'Acerca la cultura electrónica a públicos nuevos y pone en valor la historia musical de las islas.'}
-  ];
-  var tabs=document.getElementById('tabs'),mod=document.getElementById('module');
-  modules.forEach(function(m,i){
-    var b=document.createElement('button');b.type='button';b.className='tab';b.setAttribute('role','tab');b.textContent=m.t;
-    b.addEventListener('click',function(){showMod(i);});tabs.appendChild(b);
-  });
-  function showMod(i){
-    var m=modules[i];
-    tabs.querySelectorAll('.tab').forEach(function(t,ti){t.setAttribute('aria-selected',ti===i?'true':'false');});
-    mod.innerHTML='<div class="module-main"><span class="num">ÁREA '+String(i+1).padStart(2,'0')+' / 10</span><h3>'+m.title+'</h3><p class="desc">'+m.desc+'</p><ul>'+m.items.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul><div class="chips">'+m.lv.map(function(l,li){return '<span class="chip'+(li===0?' hot':'')+'">'+l+'</span>';}).join('')+'</div></div>'+
-      '<div class="module-side"><div><span class="k">Imparte</span><div class="who">'+m.who+'</div><div class="whorole">'+m.role+'</div></div><div class="value"><span class="k">Por qué importa</span><p>'+m.value+'</p></div></div>';
-  }
-  showMod(0);
-
-  /* formats */
-  var formats=[
-    {d:'2 h',t:'Masterclass',cap:'30–80 personas',dur:'2 horas',lvl:'Todos',txt:'Una persona referente comparte su experiencia y responde preguntas. Ideal para abrir una edición y atraer público nuevo.'},
-    {d:'3–4 h',t:'Taller práctico',cap:'8–12 personas',dur:'3–4 horas',lvl:'Por niveles',txt:'Práctica guiada en cabina o estudio, con equipo profesional y atención individual.'},
-    {d:'1–2 h',t:'Charla y mesa redonda',cap:'Hasta 150 personas',dur:'1–2 horas',lvl:'Abierto',txt:'Varias voces de la industria (artistas, promotores, salas) debaten sobre un tema del sector.'},
-    {d:'2–3 días',t:'Bootcamp',cap:'10–15 personas',dur:'2–3 días',lvl:'Intermedio y avanzado',txt:'Formación intensiva que recorre varias áreas y termina con una actuación del alumnado en un club.'},
-    {d:'1 noche',t:'Lab Showcase',cap:'Público general',dur:'Una noche',lvl:'Alumnado',txt:'El alumnado pincha ante público real, conectando el Lab con los eventos de New Wave. Formación, primer escenario y difusión en un mismo formato.'}
-  ];
-  var fWrap=document.getElementById('formats'),fDet=document.getElementById('fmtDetail');
-  formats.forEach(function(f,i){
-    var b=document.createElement('button');b.type='button';b.className='fmt';
-    b.innerHTML='<span class="d">'+f.d+'</span><h4>'+f.t+'</h4>';
-    b.addEventListener('click',function(){showFmt(i);});fWrap.appendChild(b);
-  });
-  function showFmt(i){
-    var f=formats[i];
-    fWrap.querySelectorAll('.fmt').forEach(function(x,xi){x.setAttribute('aria-pressed',xi===i?'true':'false');});
-    fDet.innerHTML='<div class="big"><span class="k">'+f.t+'</span><p>'+f.txt+'</p></div><div><span class="k">Aforo</span><div class="v">'+f.cap+'</div></div><div><span class="k">Duración</span><div class="v">'+f.dur+'</div></div><div><span class="k">Nivel</span><div class="v">'+f.lvl+'</div></div>';
-  }
-  showFmt(0);
-
-  /* islands */
-  var YOUTH=0.156;
-  var islands=[
-    {id:'hi',n:'El Hierro',pop:11786,phase:3,x:40,y:276,shape:'e',rx:20,ry:13,r:-20,txt:'La isla más pequeña: formato reducido de una jornada, complementado con contenido online y plazas en ediciones de otras islas.'},
-    {id:'lp',n:'La Palma',pop:85383,phase:3,x:62,y:110,shape:'e',rx:16,ry:32,r:8,txt:'Una edición propia por año para una población joven alejada de las capitales, con talleres en cabina y una charla abierta.'},
-    {id:'go',n:'La Gomera',pop:22507,phase:3,x:130,y:220,ly:262,shape:'c',r0:16,txt:'Jornada insular adaptada, ligada a los espacios juveniles y culturales de la isla.'},
-    {id:'tf',n:'Tenerife',pop:959189,phase:1,x:212,y:184,ly:132,shape:'e',rx:54,ry:27,r:-32,txt:'Origen de New Wave y sede del piloto. Comunidad activa, artistas consolidados y salas con equipamiento profesional.'},
-    {id:'gc',n:'Gran Canaria',pop:869984,phase:2,x:330,y:240,shape:'c',r0:34,txt:'Segunda gran población joven del archipiélago. Ediciones con ponentes locales junto al equipo base.'},
-    {id:'fv',n:'Fuerteventura',pop:126676,phase:2,x:520,y:166,ly:238,lx:500,shape:'e',rx:18,ry:50,r:34,txt:'Una de las islas con mayor crecimiento de población. Público joven en aumento y menos oferta formativa cultural.'},
-    {id:'lz',n:'Lanzarote',pop:163230,phase:2,x:572,y:62,shape:'e',rx:18,ry:36,r:28,txt:'Isla en pleno crecimiento de población, con festivales de electrónica al aire libre y público joven en aumento.'}
-  ];
-  function fmt(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,'.');}
-  function roundTo(n,step){return Math.round(n/step)*step;}
-  var map=document.getElementById('map'),NS='http://www.w3.org/2000/svg',panel=document.getElementById('islandPanel');
-  islands.forEach(function(is,i){
-    var g=document.createElementNS(NS,'g');g.setAttribute('class','isl p'+is.phase);g.setAttribute('tabindex','0');g.setAttribute('role','button');g.setAttribute('aria-label',is.n);
-    var sh;
-    if(is.shape==='c'){sh=document.createElementNS(NS,'circle');sh.setAttribute('cx',is.x);sh.setAttribute('cy',is.y);sh.setAttribute('r',is.r0);}
-    else{sh=document.createElementNS(NS,'ellipse');sh.setAttribute('cx',is.x);sh.setAttribute('cy',is.y);sh.setAttribute('rx',is.rx);sh.setAttribute('ry',is.ry);sh.setAttribute('transform','rotate('+is.r+' '+is.x+' '+is.y+')');}
-    g.appendChild(sh);
-    var tx=document.createElementNS(NS,'text');
-    var off=(is.shape==='c'?is.r0:Math.max(is.rx,is.ry))+18;
-    var ly=is.y+off; if(ly>314) ly=is.y-off+4; if(is.ly) ly=is.ly;
-    tx.setAttribute('x',is.lx||is.x);tx.setAttribute('y',ly);tx.setAttribute('text-anchor','middle');tx.textContent=is.n;
-    g.appendChild(tx);
-    g.addEventListener('click',function(){selIsland(i);});
-    g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();selIsland(i);}});
-    map.appendChild(g);
-  });
-  var phaseTxt={1:'Fase 1 · Piloto',2:'Fase 2',3:'Fase 3'};
-  function selIsland(i){
-    var is=islands[i];
-    map.querySelectorAll('.isl').forEach(function(g,gi){g.classList.toggle('sel',gi===i);});
-    panel.innerHTML='<span class="phase">'+phaseTxt[is.phase]+'</span><h3>'+is.n+'</h3>'+
-      '<div class="row"><span class="muted">Población</span><b>'+fmt(is.pop)+'</b></div>'+
-      '<div class="row"><span class="muted">Jóvenes de 16 a 29 años (est.)</span><b>≈ '+fmt(roundTo(is.pop*YOUTH,100))+'</b></div>'+
-      '<p>'+is.txt+'</p>';
-  }
-  selIsland(3);
-
-  /* calculator */
-  var sel={tf:true,gc:false,lz:false,fv:false,lp:false,go:false,hi:false};
-  var order=['tf','gc','lz','fv','lp','go','hi'];
-  var chipWrap=document.getElementById('islChips');
-  order.forEach(function(id){
-    var is=islands.filter(function(x){return x.id===id;})[0];
-    var b=document.createElement('button');b.type='button';b.className='isl-chip';b.textContent=is.n;b.setAttribute('aria-pressed',sel[id]?'true':'false');
-    b.addEventListener('click',function(){sel[id]=!sel[id];b.setAttribute('aria-pressed',sel[id]?'true':'false');calc();});
-    chipWrap.appendChild(b);
-  });
-  var pct=document.getElementById('pct'),jor=document.getElementById('jor'),afo=document.getElementById('afo');
-  [pct,jor,afo].forEach(function(el){el.addEventListener('input',calc);});
-  function countUp(el,to,suffix){
-    var from=parseFloat(el.dataset.v||'0'),start=performance.now(),dur=450;el.dataset.v=to;
-    function st(t){var p=Math.min(1,(t-start)/dur),e=1-Math.pow(1-p,3),v=from+(to-from)*e;el.textContent=fmt(v)+(suffix||'');if(p<1)requestAnimationFrame(st);}
-    requestAnimationFrame(st);
-  }
-  function calc(){
-    var ids=order.filter(function(id){return sel[id];});
-    var n=ids.length;
-    var young=ids.reduce(function(a,id){var is=islands.filter(function(x){return x.id===id;})[0];return a+is.pop*YOUTH;},0);
-    var p=parseFloat(pct.value),j=parseInt(jor.value,10),a=parseInt(afo.value,10);
-    document.getElementById('pctOut').textContent=(p%1?p.toLocaleString('es-ES'):p)+' %';
-    document.getElementById('jorOut').textContent=j;
-    document.getElementById('afoOut').textContent=a;
-    var interest=young*p/100,seats=n*j*a,hours=n*j*6,pros=n*j*4;
-    countUp(document.getElementById('rYoung'),roundTo(young,100));
-    countUp(document.getElementById('rInt'),roundTo(interest,10));
-    countUp(document.getElementById('rSeats'),seats);
-    countUp(document.getElementById('rHours'),hours);
-    countUp(document.getElementById('rPros'),pros);
-    var cov=interest>0?Math.min(100,seats/interest*100):0;
-    document.getElementById('rCover').textContent=(n?Math.round(cov):0)+' %';
-    var line=document.getElementById('rLine'),sub=document.getElementById('rLineSub');
-    if(!n){line.textContent='Elige al menos una isla';sub.textContent='';return;}
-    line.textContent=n+(n===1?' isla · ':' islas · ')+fmt(seats)+' plazas';
-    sub.textContent='Con un '+(p%1?p.toLocaleString('es-ES'):p)+' % de interés hay unas '+fmt(roundTo(interest,10))+' personas potenciales: '+(cov>=100?'la oferta cubre toda la demanda estimada.':'la demanda estimada supera la oferta, así que hay margen para crecer.');
-  }
-  calc();
 })();
 </script>
 </body>
